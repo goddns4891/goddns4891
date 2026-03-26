@@ -1,10 +1,3 @@
-## Hi there 👋
-
-<!--
-**goddns4891/goddns4891** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
 ## 🙋 About Me
 - 🔭 현재: AI·교육 콘텐츠 기획 및 연구 (러닝스파크)
 - 🌱 관심 분야: 디지털 리터러시, 성인 교육, AI 활용 교수법
